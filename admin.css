@@ -1,0 +1,3 @@
+body{background:#f5f3fa;color:#1C1633}aside{position:fixed;inset:0 auto 0 0;width:190px;background:#1C1633;padding:16px}aside a{display:block;padding:7px}section{margin-left:190px;padding:24px;overflow:auto}table{width:100%;background:#fff;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid #ddd;text-align:left}.kpi{display:flex;flex-wrap:wrap;gap:12px}.kpi div{background:#fff;padding:16px;min-width:150px;font-size:22px}b{color:#5526A8}
+input,select{background:#fff;color:#1C1633;border-color:#ccc}.box{background:#fff}.chart{display:flex;align-items:end;gap:6px;height:120px;margin:16px 0}.chart i{flex:1;background:#7948D5}
+@media(max-width:700px){aside{position:static;width:auto;display:flex;flex-wrap:wrap}section{margin:0;padding:12px}}
